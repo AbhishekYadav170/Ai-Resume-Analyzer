@@ -30,8 +30,11 @@ app.get("/", (req, res) => {
 
 // 7. API routes
 const healthRoutes = require("./src/routes/health.routes");
-
 app.use("/api/health", healthRoutes);
+
+//Ai routes
+const aiRoutes = require("./src/routes/ai.routes");
+app.use("/api/ai", aiRoutes);
 
 // 8. Start server
 app.listen(PORT, () => {
